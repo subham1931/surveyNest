@@ -1,0 +1,94 @@
+.splash-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  padding: 26px;
+  background: linear-gradient(180deg, #4a91ee 0%, #2f80ed 55%, #286fd3 100%);
+}
+
+.splash-card {
+  width: min(390px, 100%);
+  min-height: min(760px, 100%);
+  text-align: center;
+  color: #f8fbff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  animation: splash-fade-in 320ms ease-out;
+}
+
+.splash-logo {
+  width: 82px;
+  height: 82px;
+  margin: 0 auto 18px;
+  border-radius: 18px;
+  background: rgb(255 255 255 / 0.92);
+  color: #2f80ed;
+  display: grid;
+  place-items: center;
+  position: relative;
+  box-shadow: 0 10px 25px rgb(0 0 0 / 0.2);
+}
+
+.splash-logo-alert {
+  position: absolute;
+  right: 14px;
+  bottom: 16px;
+  font-size: 0.95rem !important;
+  color: #2f80ed;
+}
+
+.splash-title {
+  margin: 0;
+  font-size: 3rem !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.02em;
+}
+
+.splash-subtitle {
+  margin-top: 8px !important;
+  color: rgb(238 246 255 / 0.92);
+  font-size: 1.02rem !important;
+}
+
+.splash-status {
+  margin-top: 64px !important;
+  margin-bottom: 12px !important;
+  color: rgb(235 245 255 / 0.9);
+  font-size: 1rem !important;
+}
+
+.splash-progress {
+  width: min(280px, 72vw);
+  height: 7px !important;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.25) !important;
+}
+
+.splash-progress .MuiLinearProgress-bar {
+  border-radius: 999px;
+  background: #ffffff !important;
+}
+
+.splash-footer {
+  margin-top: auto !important;
+  margin-bottom: 6px !important;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.72rem !important;
+  color: rgb(236 246 255 / 0.55);
+}
+
+@keyframes splash-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
